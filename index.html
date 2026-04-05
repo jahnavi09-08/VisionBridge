@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>VisionBridge – AI Accessibility</title>
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/coco-ssd"></script>
+</head>
+
+<body>
+  <p id="status">System Ready</p>
+
+  <div class="container">
+
+    <h1>VisionBridge</h1>
+    <p class="tagline">Your AI-powered vision assistant</p>
+
+    <div class="video-container">
+      <video id="video" autoplay playsinline></video>
+    </div>
+
+    <!-- Language Buttons -->
+    <div class="language-toggle">
+      <button onclick="setLanguage('english-US')">ENGLISH</button>
+      <button onclick="setLanguage('hindi-IN')">HINDI</button>
+    </div>
+
+    <div class="controls">
+      <button onclick="startCamera()">📷 Camera</button>
+      <button onclick="startVoice()">🎤 Voice</button>
+      <button onclick="detectObjects()">🔍 Detect</button>
+      <button onclick="sendEmergency()">🚨 SOS</button>
+    </div>
+
+    <p id="output">Status: Waiting...</p>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
